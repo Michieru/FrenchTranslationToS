@@ -6217,3 +6217,6 @@ UI_20261006_006216	{@st66d}{s18}Points d'Exposition {#%s}%s{/} / %s{/}	{@st66d}{
 UI_20261006_006217	{@st66d}{s12}Plus le rang de l'Autel est élevé, plus la limite de Points d'Exposition augmente.{/}	{@st66d}{s12}제단 등급이 오를수록 전시 점수 한도가 증가합니다.{/}
 UI_20261006_006218	Objectif cible - Vaincre Nebulas	목표 - 네뷸라스 처치
 UI_20261006_006219	{#8FFFA8}Vaincu{/}	{#8FFFA8}처치 완료{/}
+UI_20261015_006220	{@st42b}{#D8C7A8}Effets de Relique{/}{/}	{@st42b}{#D8C7A8}유물 효과{/}{/}
+UI_20261019_006221	%s%s Quantité possédée : {@st66d_y}%s{/}	%s%s 보유량:{@st66d_y}%s{/}
+UI_20261019_006222	{@st42}{#AAB1BC}{s12}Affiche le butin du terrain et les récompenses d'événement.	{@st42}{#AAB1BC}{s12}필드 루팅과 이벤트 필드 보상이 표시됩니다.
