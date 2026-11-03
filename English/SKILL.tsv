@@ -26584,3 +26584,61 @@ SKILL_20261006_026583	Duration #{CaptionRatio2}# seconds{nl}Targets #{CaptionRat
 SKILL_20261006_026584	Increases the critical damage of Officiant skills by 15%	오피시언트 스킬의 치명타 대미지 15% 증가
 SKILL_20261006_026585	* Applies the [Encroachment] debuff to enemies on the [Haze]{nl}* Gains 1 stack every second while the enemy stays inside the [Haze]{nl}* Disappears immediately once the enemy leaves the [Haze]{nl}* Encroachment{nl}- Up to 20 stacks{nl}- Final damage of Officiant skills increased by 0.5% per stack{nl}* The [Haze] duration is reduced to 30 seconds{nl}* Can only be changed in a town.	* [연무] 위의 적에게 [잠식] 디버프를 부여함{nl}* [연무] 안에 머무는 동안 1초마다 1중첩 증가{nl}* [연무]를 벗어나면 즉시 사라짐{nl}* 잠식{nl}- 최대 20 중첩{nl}- 1중첩당 오피시언트 스킬의 최종 대미지 0.5% 증가{nl}* [연무] 지속시간이 30초로 감소함{nl}* 마을에서만 변경 가능합니다.
 SKILL_20261006_026586	* Using Incense Breath grants the [Divine Aroma] buff for 3 seconds{nl}* Divine Aroma{nl}- Critical damage of Officiant skills increased by 15%{nl}* SP consumption increased by 50%{nl}* Can only be changed in a town.	* 인센스 브레스 사용 시 3초 동안 [예향] 버프 부여{nl}* 예향{nl}- 오피시언트 스킬의 치명타 대미지 15% 증가{nl}* SP소모 50% 증가{nl}* 마을에서만 변경 가능합니다.
+SKILL_20261030_026587	Feint Edge	페인트 엣지
+SKILL_20261030_026588	Pierce enemies in front. Obtains [Picaresque] upon using the skill.	전방의 적을 찔러 피해를 줍니다. 스킬 사용 시 [피카레스크]를 획득합니다.
+SKILL_20261030_026589	Stab Flurry	스탭 플러리
+SKILL_20261030_026590	Rapidly stabs enemies in front in quick succession with a dagger.{nl}Obtains [Picaresque] upon using the skill.	단검으로 전방의 적을 빠르게 연속으로 찌릅니다. 스킬 사용 시 [피카레스크]를 획득합니다.
+SKILL_20261030_026591	Skill Factor #{SkillFactor}#% x 9{nl}Targets #{CaptionRatio}#	스킬 계수 #{SkillFactor}#% x 9회{nl}대상 수 #{CaptionRatio}#
+SKILL_20261030_026592	Sneak Instinct	스닉 인스팅트
+SKILL_20261030_026593	Sharpens senses to increase Evasion and Movement Speed, and enhances the Critical Damage of Picaro skills.	감각을 곤두세워 회피와 이동속도를 높이고, 피카로 스킬의 치명타 대미지를 강화합니다.
+SKILL_20261030_026594	Increases #{CaptionRatio2}#% Evasion{nl}Movement Speed increases by 10{nl}Increases Picaro Skill Critical Damage by #{CaptionRatio}#%{nl}Duration : 30 minutes	회피 #{CaptionRatio2}#% 증가{nl}이동속도 10 증가{nl}피카로 스킬 치명타 대미지 #{CaptionRatio}#% 증가{nl}지속시간 30분
+SKILL_20261030_026595	Knife Barrage	나이프 배라지
+SKILL_20261030_026596	Throws knives forward in a fan shape all at once to deal damage and inflict [Knife Barrage: Mark].{nl}Targets afflicted with [Knife Barrage: Mark] have their Critical Resistance reduced.{nl}Obtains [Picaresque] upon using the skill.	전방 부채꼴로 나이프를 일제히 던져 피해를 주고 [나이프 배라지: 표적]을 남깁니다. [나이프 배라지: 표적]에 걸린 대상은 치명타 저항이 감소합니다. 스킬 사용 시 [피카레스크]를 획득합니다.
+SKILL_20261030_026597	Skill Factor #{SkillFactor}#% x 5{nl}[Knife Barrage: Mark] decreases Target Critical Resistance 20%{nl}Duration: 3 seconds{nl}Targets #{CaptionRatio}#	스킬 계수 #{SkillFactor}#% x 5회{nl}[나이프 배라지: 표적] 대상의 치명타 저항 20% 감소{nl}지속시간 3초{nl}대상 수 #{CaptionRatio}#
+SKILL_20261030_026598	Lacrima	라크리마
+SKILL_20261030_026599	Detonates a tear gas grenade at the target's location to create a tear gas area.{nl}Enemies within the area take continuous damage, suffer reduced Evasion, and take increased Critical Damage from your Picaro skills.{nl}Obtains [Picaresque] upon using the skill.	대상의 위치에 최루탄을 터뜨려 최루 지대를 만듭니다. 지대 안의 적은 지속적으로 피해를 입고 회피가 감소하며, 자신의 피카로 스킬에 받는 치명타 대미지가 증가합니다. 스킬 사용 시 [피카레스크]를 획득합니다.
+SKILL_20261030_026600	Skill Factor #{SkillFactor}#% x 10{nl}decreases [Lacrima] Target Evasion 20%, Critical Damage taken from your Picaro skills +20%{nl}Duration 5 seconds{nl}Targets #{CaptionRatio}#	스킬 계수 #{SkillFactor}#% x 10회{nl}[라크리마] 대상의 회피 20% 감소, 자신의 피카로 스킬에 받는 치명타 대미지 20% 증가{nl}지속시간 5초{nl}대상 수 #{CaptionRatio}#
+SKILL_20261030_026601	Can be used when [Picaresque] is at maximum stacks, repeatedly slashing enemies in front multiple times in quick succession.{nl}[Picaresque] is removed after use.	[피카레스크]가 최대 중첩일 때 사용할 수 있으며, 전방의 적을 여러 차례 연속으로 베어 냅니다. 사용 후 [피카레스크]가 해제됩니다.
+SKILL_20261030_026602	Skill Factor #{SkillFactor}#% x 8{nl}Targets #{CaptionRatio}#	스킬 계수 #{SkillFactor}#% x 8회{nl}대상 수 #{CaptionRatio}#
+SKILL_20261030_026603	Picaresque	피카레스크
+SKILL_20261030_026604	Increases Minimum Critical Rate 1%, Accuracy 1%(Ratio), Block Penetration 1%(Ratio) for Picaro skills per stack	중첩당 피카로 스킬 최소 치명타 1%, 명중 1%(비율), 블록 관통 1%(비율) 증가
+SKILL_20261030_026605	- Increases Picaro skills Minimum Critical Rate 15%, Accuracy 15% (Ratio), Block Penetration 15%(Ratio){nl}- Can use Vendetta	- 피카로 스킬 최소 치명타 15%, 명중 15%(비율), 블록 관통 15%(비율) 증가{nl}- 벤데타 사용 가능
+SKILL_20261030_026606	Opening	틈새
+SKILL_20261030_026607	Increases Picaro Skill Damage	피카로 스킬 대미지 증가
+SKILL_20261030_026608	Increases Evasion, Movement Speed, Picaro Skill Critical Damage	회피, 이동속도, 피카로 스킬 치명타 대미지 증가
+SKILL_20261030_026609	Knife Barrage: Mark	나이프 배라지: 표적
+SKILL_20261030_026610	Decreases Evasion, increases Critical Damage taken from your Picaro skills	회피 감소, 디버프를 건 피카로의 피카로 스킬에 받는 치명타 대미지 증가
+SKILL_20261030_026611	Vendetta Color Blend	벤데타 컬러 블렌드
+SKILL_20261030_026612	* Grants 1 stack of [Picaresque] buff upon using attack skills (excluding Vendetta){nl}* Lacrima grants 1 stack upon casting; does not stack from the area's continuous damage{nl}* Can use Vendetta skill at maximum stacks{nl}* Picaresque{nl}- Effects apply only to Picaro skills{nl}- Increases Minimum Critical Rate by 1%, Accuracy by 1%(Ratio), and Block Penetration by 1%(Ratio) per stack{nl}- Maximum 15 stacks{nl}- At maximum stacks, duration changes to 10 seconds and no further Picaresque buffs are granted{nl}- When the 10-second max stack duration ends, stacks reset and accumulate from 0 again{nl}- When Vendetta ends, the Picaresque buff is removed (also removed if interrupted mid-cast){nl}* Duration: 60 seconds	* 공격 스킬 사용 시 [피카레스크] 버프 1중첩 부여 (벤데타 제외){nl}* 라크리마는 시전 시 1중첩 부여, 지대의 지속 피해로는 쌓이지 않음{nl}* 최대 중첩 시 벤데타 스킬을 사용할 수 있음{nl}* 피카레스크{nl}- 효과는 피카로 스킬에만 적용{nl}- 중첩당 최소 치명타 1%, 명중 1%(비율), 블록 관통 1%(비율) 증가{nl}- 최대 15중첩{nl}- 최대 중첩 시 지속시간이 10초로 변경되고, 더 이상 피카레스크 버프가 부여되지 않음{nl}- 최대 중첩 10초가 끝나면 0중첩부터 다시 쌓음{nl}- 벤데타 사용이 끝나면 피카레스크 버프 해제 (중간에 끊겨도 해제){nl}* 지속시간 : 60초
+SKILL_20261030_026613	Feint Edge: Enhance	페인트 엣지: 강화
+SKILL_20261030_026614	Stab Flurry: Enhance	스탭 플러리: 강화
+SKILL_20261030_026615	Sneak Instinct: Enhance	스닉 인스팅트: 강화
+SKILL_20261030_026616	- Increases the Critical Damage bonus of [Sneak Instinct] by 0.5% per attribute level{nl}* Increases additional 10% upon reaching max master level	* [스닉 인스팅트]의 치명타 대미지 증가 효과가 특성 레벨당 0.5% 증가{nl}* 최고 레벨 마스터 시 10% 추가로 증가
+SKILL_20261030_026617	Knife Barrage: Enhance	나이프 배라지: 강화
+SKILL_20261030_026618	Lacrima: Enhance	라크리마: 강화
+SKILL_20261030_026619	[Arts] Feint Edge: Enhanced Upgrade	[아츠] 페인트 엣지: 상급 강화
+SKILL_20261030_026620	[Arts] Stab Flurry: Enhanced Upgrade	[아츠] 스탭 플러리: 상급 강화
+SKILL_20261030_026621	[Arts] Knife Barrage: Enhanced Upgrade	[아츠] 나이프 배라지: 상급 강화
+SKILL_20261030_026622	[Arts] Lacrima: Enhanced Upgrade	[아츠] 라크리마: 상급 강화
+SKILL_20261030_026623	[Arts] Vendetta: Enhanced Upgrade	[아츠] 벤데타: 상급 강화
+SKILL_20261030_026624	[Arts] Feint Edge: Opening	[아츠] 페인트 엣지: 틈새
+SKILL_20261030_026625	- Reduces skill factor by 20%, but grants the [Opening] buff to yourself for 3 seconds upon using the skill{nl}* Increases Picaro skill damage by 20% when attacking enemies while in the [Opening] state{nl}* Can only be changed in town.	* 스킬 계수가 20% 감소하지만, 스킬 사용 시 자신에게 3초 동안 [틈새] 버프 부여{nl}* [틈새] 상태에서 적 공격 시 피카로 스킬 대미지 20% 증가{nl}* 마을에서만 변경 가능합니다.
+SKILL_20261030_026626	[Arts] Stab Flurry: Defenseless	[아츠] 스탭 플러리: 무방비
+SKILL_20261030_026627	- Increases damage dealt by Stab Flurry by 30% against targets afflicted with your [Lacrima] debuff{nl}* SP consumption increased by 30%{nl}* Can only be changed in town.	* 자신이 부여한 [라크리마] 디버프가 걸린 대상에게 스탭 플러리가 주는 대미지가 30% 증가함{nl}* SP 소모 30% 증가{nl}* 마을에서만 변경 가능합니다.
+SKILL_20261030_026628	[Arts] Knife Barrage: Mark	[아츠] 나이프 배라지: 표적
+SKILL_20261030_026629	- Increases damage dealt by Vendetta by 50% against targets afflicted with your [Knife Barrage: Mark]{nl}* Knife Barrage SP consumption increased by 50%{nl}* Can only be changed in town.	* 자신이 부여한 [나이프 배라지: 표적]이 걸린 대상에게 벤데타가 주는 대미지가 50% 증가함{nl}* 나이프 배라지 SP 소모 50% 증가{nl}* 마을에서만 변경 가능합니다.
+SKILL_20261030_026630	Lacrima: Free Aim	라크리마: 무조준
+SKILL_20261030_026631	- Always creates a tear gas area in front of yourself without designating a target{nl}* SP consumption increased by 30%{nl}* Can only be changed in town.	* 대상을 지정하지 않고 항상 자신의 전방에 최루 지대를 생성함{nl}* SP 소모 30% 증가{nl}* 마을에서만 변경 가능합니다.
+SKILL_20261030_026632	[Arts] Vendetta: Aftertaste	[아츠] 벤데타: 여운
+SKILL_20261030_026633	- After using Vendetta, [Picaresque] accumulates starting from 5 stacks{nl}* SP consumption increased by 50%{nl}* Can only be changed in town.	* 벤데타 사용 후 [피카레스크]가 5중첩부터 다시 쌓임{nl}* SP 소모 50% 증가{nl}* 마을에서만 변경 가능합니다.
+SKILL_20261030_026634	Feint Edge Lv 1 and above	페인트 엣지 1레벨 이상
+SKILL_20261030_026635	Stab Flurry Lv 1 and above	스탭 플러리 1레벨 이상
+SKILL_20261030_026636	Sneak Instinct Lv 1 and above	스닉 인스팅트 1레벨 이상
+SKILL_20261030_026637	Knife Barrage Lv 1 and above	나이프 배라지 1레벨 이상
+SKILL_20261030_026638	Lacrima Lv 1 and above	라크리마 1레벨 이상
+SKILL_20261030_026639	Vendetta Lv 1 and above	벤데타 1레벨 이상
+SKILL_20261030_026640	[Feint Edge: Enhance] Attribute Lv. 65	[페인트 엣지: 강화] 특성 65 레벨 달성
+SKILL_20261030_026641	[Stab Flurry: Enhance] Attribute Lv. 65	[스탭 플러리: 강화] 특성 65 레벨 달성
+SKILL_20261030_026642	[Knife Barrage: Enhance] Attribute Lv. 65	[나이프 배라지: 강화] 특성 65 레벨 달성
+SKILL_20261030_026643	[Lacrima: Enhance] Attribute Lv. 65	[라크리마: 강화] 특성 65 레벨 달성
+SKILL_20261030_026644	[Vendetta: Enhance] Attribute Lv. 65	[벤데타: 강화] 특성 65 레벨 달성

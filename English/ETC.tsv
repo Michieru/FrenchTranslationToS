@@ -83437,9 +83437,9 @@ ETC_20260930_083417	[Archaeology] Laimonas Prayer Stone (Rare)	[고고학] 라�
 ETC_20260930_083418	A small prayer stone found beside an old goddess statue by the roadside of Siauliai.{nl}As a Rare grade item, it is granted 2 prefix stats and 2 suffix stats.{nl}{nl}Can be registered at the Last Altar.	샤울레이 길가의 오래된 여신상 곁에서 발견된 작은 기도석입니다.{nl}레어 등급으로 접두 옵션 2개와 접미 옵션 2개가 부여됩니다.{nl}{nl}마지막 제단에 등록할 수 있습니다.
 ETC_20260930_083419	[Archaeology] Gabija Ember Jewel (Normal)	[고고학] 가비야 잔불 보석 (일반)
 ETC_20260930_083420	A red jewel that remained deep inside the Mage Tower without ever cooling.{nl}As a Normal grade item, it is granted 1 prefix stat.{nl}{nl}Can be registered at the Last Altar.	마법사의 탑 깊은 곳에서 식지 않은 채 남아 있던 붉은 보석입니다.{nl}일반 등급으로 접두 옵션 1개가 부여됩니다.{nl}{nl}마지막 제단에 등록할 수 있습니다.
-ETC_20260930_083421	[Archaeology] Gabija Ember Jewel (Normal)	[고고학] 가비야 잔불 보석 (매직)
+ETC_20260930_083421	[Archaeology] Gabija Ember Jewel (Magic)	[고고학] 가비야 잔불 보석 (매직)
 ETC_20260930_083422	A red jewel that remained deep inside the Mage Tower without ever cooling.{nl}As a Magic grade item, it is granted 1 prefix stat and 1 suffix stat.{nl}{nl}Can be registered at the Last Altar.	마법사의 탑 깊은 곳에서 식지 않은 채 남아 있던 붉은 보석입니다.{nl}매직 등급으로 접두 옵션 1개와 접미 옵션 1개가 부여됩니다.{nl}{nl}마지막 제단에 등록할 수 있습니다.
-ETC_20260930_083423	[Archaeology] Gabija Ember Jewel (Normal)	[고고학] 가비야 잔불 보석 (레어)
+ETC_20260930_083423	[Archaeology] Gabija Ember Jewel (Rare)	[고고학] 가비야 잔불 보석 (레어)
 ETC_20260930_083424	A red jewel that remained deep inside the Mage Tower without ever cooling.{nl}As a Rare grade item, it is granted 2 prefix stats and 2 suffix stats.{nl}{nl}Can be registered at the Last Altar.	마법사의 탑 깊은 곳에서 식지 않은 채 남아 있던 붉은 보석입니다.{nl}레어 등급으로 접두 옵션 2개와 접미 옵션 2개가 부여됩니다.{nl}{nl}마지막 제단에 등록할 수 있습니다.
 ETC_20260930_083425	[Archaeology] Neringa Thread of Fate (Normal)	[고고학] 네링가 운명의 실 (일반)
 ETC_20260930_083426	A skein of thread bearing the traces of a guide who moved according to Laima's foresight.{nl}As a Normal grade item, it is granted 1 prefix stat.{nl}{nl}Can be registered at the Last Altar.	라이마의 예지를 따라 움직였던 인도자의 흔적이 남은 실타래입니다.{nl}일반 등급으로 접두 옵션 1개가 부여됩니다.{nl}{nl}마지막 제단에 등록할 수 있습니다.
@@ -84538,3 +84538,117 @@ ETC_20261021_084518	ATK against all monster types (excluding Human-type)	모든 
 ETC_20261021_084519	Unable to proceed identification because the option information saved on the Relic cannot be verified.	유물에 저장된 옵션 정보를 확인할 수 없어 감정을 진행할 수 없습니다.
 ETC_20261021_084520	Cannot proceed identifying Relic. Please try again in a moment.	현재 이 유물의 감정을 진행할 수 없습니다. 잠시 후 다시 시도해 주세요.
 ETC_20261021_084521	ATK against Insect-type monsters	곤충형 몬스터 대상 공격력
+ETC_20261026_084522	Cleared Goddess: Wings of False Radiance (Hard) and Wings of Fallen Judgment (Hard) 150 times each.	가디스 : 거짓된 광휘의 날개(Hard)와 타락한 심판의 날개(Hard)를 각각 150회 클리어 했습니다.
+ETC_20261026_084523	{nl} {nl}{@st66d_y}{s17}[Function Command]{/}{/}{nl} {nl}/indun : Check the location and remaining entries of all Instanced Dungeons.{nl}/block teamname : Blocks all chat and notification messages from characters belonging to the specified Team Name.{nl}/memberinfo teamname: Opens and inspects the character info window of the most recently logged-in or currently active character of the specified Team Name. (Characters that have enabled "Block Character Info Inspection" in Game Settings cannot be viewed.){nl}!! message: Displays a speech bubble above the character's head. (Does not appear in the chat window.)	{nl} {nl}{@st66d_y}{s17}[기능 명령어]{/}{/}{nl} {nl}/인던 : 모든 인스턴스 던전의 위치와 입장횟수를 확인할 수 있습니다.{nl}/차단 팀명 : 해당 팀명을 가진 캐릭터의 채팅이나 알림메시지를 모두 차단합니다.{nl}/memberinfo 팀명: 해당 팀명의 가장 최근 접속한 또는 접속 중인 캐릭터 정보창을 띄워 살펴볼 수 있습니다. (게임 옵션에서 정보 조회 거부를 설정한 캐릭터는 볼 수 없습니다.){nl}!! 할말: 캐릭터 머리 위에 머리말를 띄웁니다. (채팅창에는 나타나지 않습니다.)
+ETC_20261026_084524	GM Command ReloadDaemonIP - Re-reads sp_service_list_1 to reset internal/external IPs for machines and daemons (Request, modified machines, completion summary, zone/barracks notification)	GM 명령 ReloadDaemonIP - sp_service_list_1 을 다시 읽어 머신·데몬 내부/외부 IP 재설정(요청·바뀐 머신·완료 요약·존/배럭 알림)
+ETC_20261026_084525	GM Command ReloadDaemonIP Failed - Failed to execute sp_service_list_1 or returned no results, or machine in memory is not found in DB. Maintaining existing IPs.	GM 명령 ReloadDaemonIP 실패 - sp_service_list_1 실행 실패·결과 없음, 또는 메모리의 머신이 DB 에 없음. 옛 IP 를 그대로 쓴다
+ETC_20261030_084526	Picaro	피카로
+ETC_20261030_084527	Vaivora Vision - Bravado	바이보라 비전 - 브라바도
+ETC_20261030_084528	(Telemetry) Server main loop heartbeat stalled for 30s or more — watchdog generated minidump (dump/*_stall_*.dmp). Process maintained.	(계측) 서버 메인 루프 하트비트가 30초 이상 정지 — 워치독이 미니덤프(dump/*_stall_*.dmp)를 남김. 프로세스는 유지
+ETC_20261030_084529	Zone Operator Remote Console (RZ_CONNECT) authentication failed - Source IP, ID, reason, consecutive failure count (D-2)	존 운영자 원격 콘솔(RZ_CONNECT) 인증 실패 - 출처 IP·ID·이유·연속 실패 수 (D-2)
+ETC_20261030_084530	Zone Operator Remote Console - Source locked due to consecutive failures (10 min) (D-2)	존 운영자 원격 콘솔 - 연속 실패로 출처 잠금(10분) (D-2)
+ETC_20261030_084531	Zone Operator Remote Console - Attempts rejected during lockout, aggregated to 1 line per min per source (D-2)	존 운영자 원격 콘솔 - 잠금 중 시도 거부, 출처마다 1분에 1줄로 묶음 (D-2)
+ETC_20261030_084532	Zone Operator Remote Console connection successful - Source IP, ID (D-2)	존 운영자 원격 콘솔 접속 성공 - 출처 IP·ID (D-2)
+ETC_20261030_084533	Zone Operator Remote Console write command (grant item, modify property, execute script) audit (D-2)	존 운영자 원격 콘솔 쓰기 명령(아이템 지급·속성 변경·스크립트 실행) 감사 (D-2)
+ETC_20261030_084534	Zone connection - groupID sent by client differs from server group (client value ignored) (D-5)	존 접속 - 클라가 보낸 groupID 가 서버가 쓰는 그룹과 다름(클라 값은 쓰지 않음) (D-5)
+ETC_20261030_084535	Integrated Zone connection - groupID sent by client is not a known server group -> connection rejected (D-5, ADR-0392)	통합 존 접속 - 클라가 보낸 groupID 가 알려진 서버 그룹이 아님 → 연결 거절 (D-5, ADR-0392)
+ETC_20261030_084536	Barracks/Zone connection limit (ConnectionGate) 10-minute observation - Current pre-auth/in-progress auth count, peak, rejected count (D-7)	배럭·존 연결 상한(ConnectionGate) 10분 관측 - 현재 인증 전·진행 중 인증 수, 최댓값, 거절 수 (D-7)
+ETC_20261030_084537	No dispatcher found for game DB command group - Command treated as failed (no crash) (D-5)	게임 DB 명령의 그룹에 해당하는 디스패처가 없음 - 명령 실패 처리(크래시 안 함) (D-5)
+ETC_20261030_084538	(Telemetry) Claude TCP listener single Poll exceeded 100ms — For validating main loop blocking hypothesis	(계측) Claude TCP 리스너 Poll 1회가 100ms 이상 — 메인 루프 블로킹 가설 검증용
+ETC_20261030_084539	(DEV_SERVER) Zone main loop interval duration 1-second aggregate (frames/avg/max, top 8 total sections = total ms / single-frame max ms)	(DEV_SERVER) 존 메인 루프 구간별 시간 1초 집계 (frames/avg/max, 합계 큰 구간 8개 = 합ms/한프레임최대ms)
+ETC_20261030_084540	(DEV_SERVER) Postponed Barracks character list response pending login verification packet (aid, pending response count)	(DEV_SERVER) 배럭 캐릭터 목록 응답을 로그인 확인 패킷 대기로 미룸 (aid, 응답 대기 수)
+ETC_20261030_084541	(DEV_SERVER) Client presence, state, and login verification wait timestamp per remaining pending response on FATAL_ZOMBIE_REF_COUNT	(DEV_SERVER) FATAL_ZOMBIE_REF_COUNT 때 남은 응답 대기마다 클라 유무·상태·로그인 확인 대기 시각
+ETC_20261030_084542	(DEV_SERVER) Zone main loop long frame (150ms or more) - Top 5 slowest sections in frame | 14 ranges (name=ms)	(DEV_SERVER) 존 메인 루프 긴 프레임(150ms 이상) - 그 프레임에서 오래 걸린 구간 5개 | 범위 14개 (이름=ms)
+ETC_20261030_084543	RVO2 agent duplicate registration detected	RVO2 에이전트 이중 등록 감지
+ETC_20261030_084544	RVO2 agent leak detected (reg/unreg invariant violation)	RVO2 에이전트 누수 탐지 (reg/unreg 불변식 위반)
+ETC_20261030_084545	RVO2 overlap measurement snapshot (60s interval, overlapping pair count + cumulative spawn jitter count)	RVO2 겹침 측정 스냅샷 (60초 주기, 겹침 쌍 개수 + 누적 스폰 지터 횟수)
+ETC_20261030_084546	RVO2 path-based detour trigger/return event (B1)	RVO2 경로 기반 우회 발동/복귀 이벤트 (B1)
+ETC_20261030_084547	RVO2 pre-arrival settlement dispersion event (Phase 2.5)	RVO2 도착 직전 정착점 분산 이벤트 (Phase 2.5)
+ETC_20261030_084548	RVO2 hot path performance metrics (60s interval: calls/succ/totalUs/avgNs/maxUs by category step/fsm_block/query/settle/detour)	RVO2 핫패스 성능 측정 (60초 주기: step/fsm_block/query/settle/detour 카테고리별 calls/succ/totalUs/avgNs/maxUs)
+ETC_20261030_084549	(DEV_SERVER) IES memory report/verification snapshot (-IESMEMREPORT / -IESSNAPSHOT, end of RegisterPostProcess) - Filename, class, property, query count, hash, time	(DEV_SERVER) IES 메모리 보고·검증 스냅숏 (-IESMEMREPORT·-IESSNAPSHOT, RegisterPostProcess 끝) - 파일 이름·클래스·프로퍼티·조회 수·해시·시간
+ETC_20261030_084550	(dev) SDR cap carryover set, but raw is below cap or SDR is under 1 — Carryover gate violation (SDR Plan U §8-4)	(dev) SDR 캡 이월이 세팅됐는데 raw 가 캡 이하이거나 SDR 이 1 미만 — 이월 게이트 위반 (SDR U안 §8-4)
+ETC_20261030_084551	(dev) Damage restored from carryover raw at SDR point exceeds carryover cap — Exit cap omitted (SDR Plan U §8-4)	(dev) SDR 지점에서 이월 raw 로 복원한 대미지가 이월 캡을 넘음 — 출구 캡 누락 (SDR U안 §8-4)
+ETC_20261030_084552	(dev) Display number passed to raid meter differs from hit packet display number — Display scale divergence (SDR Plan U §8-4)	(dev) 레이드 미터에 넘긴 화면 숫자와 히트 패킷 화면 숫자가 다름 — 표시 스케일 분기 (SDR U안 §8-4)
+ETC_20261030_084553	(dev) lua AddHP(negative)/SetHP(decrease) deducted SDR boss HP outside DoDamage - Skipped SDR, cap, lock floor, shield, and meter. Check lua[file:line] (_docs/SDR/_confirm_sdr_기획로직_방어.md §3)	(dev) lua AddHP(음수)/SetHP(감소) 가 SDR 보스 HP 를 DoDamage 밖에서 깎음 - SDR·캡·잠금 바닥·실드·미터를 건너뜀. lua[파일:줄] 확인 (_docs/SDR/_confirm_sdr_기획로직_방어.md §3)
+ETC_20261030_084554	(dev) Hit with cap carryover overwritten by script/handler and unusable at SDR point - Use ScaleSkillResultCapCarry for proportional overwrite, TakeSkillResultShareDamage for redistribution (_docs/SDR/_confirm_sdr_기획로직_방어.md §3)	(dev) 캡 이월이 세팅된 타격을 스크립트·핸들러가 다시 써서 SDR 지점에서 못 씀 - 비례 재기록은 ScaleSkillResultCapCarry, 재분배는 TakeSkillResultShareDamage (_docs/SDR/_confirm_sdr_기획로직_방어.md §3)
+ETC_20261030_084555	(dev) SDR modified via SetMonsterSpecialCalcProp during combat (HP < MHP) - Effective HP changes mid-battle (_docs/SDR/_confirm_sdr_기획로직_방어.md §3)	(dev) 전투 중(HP < MHP) SetMonsterSpecialCalcProp 로 SDR 이 바뀜 - 유효 체력이 도중에 바뀐다 (_docs/SDR/_confirm_sdr_기획로직_방어.md §3)
+ETC_20261030_084556	(dev) Zone server memory metrics - MemoryStat per minute (Private, WS, heap used/committed, pool chunks, zombies, queues), startup sizeof, IES load total, ItemTable phase (_docs/zserver_memory/_confirm_zserver_memory_analysis.md §5, Dev #162730)	(dev) 존 서버 메모리 계측 - 분당 MemoryStat(Private·WS·힙 사용/커밋·풀 청크·좀비·큐), 기동 sizeof·IES 로드 합·ItemTable 단계 (_docs/zserver_memory/_confirm_zserver_memory_analysis.md §5, Dev #162730)
+ETC_20261030_084557	Title - Picaro	칭호 - 피카로
+ETC_20261030_084558	Archer - Officiant Special Class Unlock Voucher	아처 계열 - 오피시언트 스페셜 클래스 해금권 상자
+ETC_20261030_084559	2026 Leticia's Treasure Selection Box (November)	2026 레티샤의 선택 상자(11월)
+ETC_20261030_084560	Use to select and obtain 1 of the S rank items from the 2026 November Leticia's Secret Cube.	사용 시 2026 년 11 월 레티샤의 시크릿 큐브 S 등급 중 하나를 선택할 수 있습니다.
+ETC_20261030_084561	[Lv2] Vaivora Vision - Bravado	[Lv2] 바이보라 비전 - 브라바도
+ETC_20261030_084562	[Lv3] Vaivora Vision - Bravado	[Lv3] 바이보라 비전 - 브라바도
+ETC_20261030_084563	[Lv4] Vaivora Vision - Bravado	[Lv4] 바이보라 비전 - 브라바도
+ETC_20261030_084564	Picaro Costume	피카로 코스튬
+ETC_20261030_084565	Picaro Tailored Suit	피카로의 맞춤 수트입니다.
+ETC_20261030_084566	Incense Breath Gem[A]	인센스 브레스 젬[A]
+ETC_20261030_084567	Ember Wave Gem[A]	엠버 웨이브 젬[A]
+ETC_20261030_084568	Incense Beacon Gem[A]	인센스 비컨 젬[A]
+ETC_20261030_084569	Vertigo Gem[A]	베르티고 젬[A]
+ETC_20261030_084570	Botafumeiro Gem[A]	보타푸메이로 젬[A]
+ETC_20261030_084571	Feint Edge Gem	페인트 엣지 젬
+ETC_20261030_084572	Stab Flurry Gem	스탭 플러리 젬
+ETC_20261030_084573	Sneak Instinct Gem	스닉 인스팅트 젬
+ETC_20261030_084574	Knife Barrage Gem	나이프 배라지 젬
+ETC_20261030_084575	Lacrima Gem	라크리마 젬
+ETC_20261030_084576	Vendetta Gem	벤데타 젬
+ETC_20261030_084577	Arts Reset Potion - Officiant[A]	아츠 초기화 포션 - 오피시언트[A]
+ETC_20261030_084578	Resets the Officiant[A] Arts applied to the character.	캐릭터에 적용된 오피시언트[A] 아츠를 초기화 합니다.
+ETC_20261030_084579	Arts Reset Potion - Officiant[A] (1 Day)	아츠 초기화 포션 - 오피시언트[A] (1일)
+ETC_20261030_084580	Arts Reset Potion - Picaro	아츠 초기화 포션 - 피카로
+ETC_20261030_084581	Resets the Picaro Arts obtained by the character.	캐릭터에 적용된 피카로 아츠를 초기화 합니다.
+ETC_20261030_084582	Arts Reset Potion - Picaro (1 Day)	아츠 초기화 포션 - 피카로 (1일)
+ETC_20261030_084583	Archer - Officiant[A] Special Class Unlock Voucher	아처 계열 - 오피시언트[A] 스페셜 클래스 해금권
+ETC_20261030_084584	Use to unlock the Archer - Officiant class.{nl}Right-click to use.	사용 시 아처 계열 - 오피시언트 클래스를 선택할 수 있습니다.{nl}마우스 오른쪽 클릭으로 사용합니다.
+ETC_20261030_084585	Archer - Officiant[A] Special Class Unlock Voucher (Untradable)	아처 계열 - 오피시언트[A] 스페셜 클래스 해금권(거래불가)
+ETC_20261030_084586	Scout - Picaro Special Class Unlock Voucher	스카우트 계열 - 피카로 스페셜 클래스 해금권
+ETC_20261030_084587	Use to unlock the Scout - Picaro Class.{nl}Right-click to use.	사용 시 스카우트 계열 - 피카로 클래스를 선택할 수 있습니다.{nl}마우스 오른쪽 클릭으로 사용합니다.
+ETC_20261030_084588	Scout - Picaro Special Class Unlock Voucher(Untradable)	스카우트 계열 - 피카로 스페셜 클래스 해금권(거래불가)
+ETC_20261030_084589	Officiant[A]	오피시언트[A]
+ETC_20261030_084590	{#ff0000}[Special Class Unlock Required]{/}{nl}{/}{nl}Picaro is a melee physical damage dealer class that relentlessly strikes with daggers and knives.{nl}It creates openings in enemies with tear gas to strike vital spots, and unleashes everything with Vendetta when [Picaresque] reaches its peak. (Cannot advance simultaneously with the Rogue class)	{#ff0000}[스페셜 클래스 해금 필요]{/}{nl}{/}{nl}피카로는 단검과 나이프로 쉴 새 없이 몰아치는 근접 물리 딜러 클래스입니다.{nl}최루 연기로 적의 빈틈을 만들어 급소를 노리고, [피카레스크]가 정점에 이르면 벤데타로 모든 것을 쏟아냅니다. (로그 클래스와 동시 전직 불가)
+ETC_20261030_084591	Incense Breath[A] Skill Level + 1	인센스 브레스[A] 스킬 레벨 + 1
+ETC_20261030_084592	OptDesc/Incense Breath[A] Skill Level + 1	OptDesc/인센스 브레스[A] 스킬 레벨 + 1
+ETC_20261030_084593	Ember Wave[A] Skill Level + 1	엠버 웨이브[A] 스킬 레벨 + 1
+ETC_20261030_084594	OptDesc/Ember Wave[A] Skill Level + 1	OptDesc/엠버 웨이브[A] 스킬 레벨 + 1
+ETC_20261030_084595	Incense Beacon[A] Skill Level + 1	인센스 비컨[A] 스킬 레벨 + 1
+ETC_20261030_084596	OptDesc/Incense Beacon[A] Skill Level + 1	OptDesc/인센스 비컨[A] 스킬 레벨 + 1
+ETC_20261030_084597	Vertigo[A] Skill Level + 1	베르티고[A] 스킬 레벨 + 1
+ETC_20261030_084598	OptDesc/Vertigo[A] Skill Level + 1	OptDesc/베르티고[A] 스킬 레벨 + 1
+ETC_20261030_084599	Botafumeiro[A] Skill Level + 1	보타푸메이로[A] 스킬 레벨 + 1
+ETC_20261030_084600	OptDesc/Botafumeiro[A] Skill Level + 1	OptDesc/보타푸메이로[A] 스킬 레벨 + 1
+ETC_20261030_084601	Feint Edge Skill Level + 1	페인트 엣지 스킬 레벨 + 1
+ETC_20261030_084602	OptDesc/Feint Edge Skill Level + 1	OptDesc/페인트 엣지 스킬 레벨 + 1
+ETC_20261030_084603	Stab Flurry Skill Level + 1	스탭 플러리 스킬 레벨 + 1
+ETC_20261030_084604	OptDesc/Stab Flurry Skill Level + 1	OptDesc/스탭 플러리 스킬 레벨 + 1
+ETC_20261030_084605	Sneak Instinct Skill Level + 1	스닉 인스팅트 스킬 레벨 + 1
+ETC_20261030_084606	OptDesc/Sneak Instinct Skill Level + 1	OptDesc/스닉 인스팅트 스킬 레벨 + 1
+ETC_20261030_084607	Knife Barrage Skill Level + 1	나이프 배라지 스킬 레벨 + 1
+ETC_20261030_084608	OptDesc/Knife Barrage Skill Level + 1	OptDesc/나이프 배라지 스킬 레벨 + 1
+ETC_20261030_084609	Lacrima Skill Level + 1	라크리마 스킬 레벨 + 1
+ETC_20261030_084610	OptDesc/Lacrima Skill Level + 1	OptDesc/라크리마 스킬 레벨 + 1
+ETC_20261030_084611	Vendetta Skill Level + 1	벤데타 스킬 레벨 + 1
+ETC_20261030_084612	OptDesc/Vendetta Skill Level + 1	OptDesc/벤데타 스킬 레벨 + 1
+ETC_20261030_084613	- All Picaro Skill Level {img green_up_arrow 16 16}1{nl} {nl}{@st66d}{s15} - Knife Barrage Final Damage {img green_up_arrow 16 16}50%{nl}{@st66d}{s15} - Lacrima Final Damage {img green_up_arrow 16 16}50%	- 피카로 모든 스킬 레벨 {img green_up_arrow 16 16}1{nl} {nl}{@st66d}{s15} - 나이프 배라지 최종 대미지 {img green_up_arrow 16 16}50%{nl}{@st66d}{s15} - 라크리마 최종 대미지 {img green_up_arrow 16 16}50%
+ETC_20261030_084614	{nl} {nl}{@st66d}{s15}- Vendetta Final Damage{img green_up_arrow 16 16}100%	{nl} {nl}{@st66d}{s15}- 벤데타 최종 대미지{img green_up_arrow 16 16}100%
+ETC_20261102_084615	Duplicate Code found in error code file. Using the first read instance.	에러 코드 파일에 같은 Code 가 두 번 있습니다. 먼저 읽은 것을 씁니다.
+ETC_20261102_084616	Failed to open error code fragment file.	에러 코드 조각 파일을 열지 못했습니다.
+ETC_20261102_084617	Actual inventory does not match precalculation during inventory phantom commit (kind: guid_exists/over_slot/reindexed/over_stack/remove_fail/remove_all_count)	인벤 팬텀 커밋 때 실제 인벤이 미리 계산과 어긋남(kind: guid_exists/over_slot/reindexed/over_stack/remove_fail/remove_all_count)
+ETC_20261102_084618	An IES column deleted from XML was queried by name at runtime (once per name). Restore the column or fix where it is read.	xml 에서 지운 IES 칸을 실행 중에 이름으로 찾았습니다(이름마다 한 번). 그 칸을 되살리거나 읽는 곳을 고쳐야 합니다.
+ETC_20261102_084619	Remote Console authentication failed	원격 콘솔 인증 실패
+ETC_20261102_084620	Remote Console connection locked due to consecutive authentication failures	원격 콘솔 연속 인증 실패로 접속 잠금
+ETC_20261102_084621	Remote Console connection rejected during lockout	원격 콘솔 잠금 중 접속 거부
+ETC_20261102_084622	Remote Console connection successful	원격 콘솔 접속 성공
+ETC_20261102_084623	Remote Console command execution log	원격 콘솔 명령 실행 기록
+ETC_20261102_084624	Zone connection - Group sent by client differs from server group	존 접속 - 클라가 보낸 그룹이 서버 그룹과 다름
+ETC_20261102_084625	Zone connection - Unknown group, connection rejected	존 접속 - 알 수 없는 그룹이라 연결 거절
+ETC_20261102_084626	Periodic connection status log	연결 상태 주기 기록
+ETC_20261102_084627	Failed to find game DB group, command failed	게임 DB 그룹을 찾지 못해 명령 실패
+ETC_20261102_084628	(dev) SDR cap carryover set, but raw is below cap or SDR is under 1 — Carryover gate violation	(dev) SDR 캡 이월이 세팅됐는데 raw 가 캡 이하이거나 SDR 이 1 미만 — 이월 게이트 위반
+ETC_20261102_084629	(dev) Damage restored from carryover raw at SDR point exceeds carryover cap — Exit cap omitted	(dev) SDR 지점에서 이월 raw 로 복원한 대미지가 이월 캡을 넘음 — 출구 캡 누락
+ETC_20261102_084630	(dev) Display number passed to raid meter differs from hit packet display number — Display scale divergence	(dev) 레이드 미터에 넘긴 화면 숫자와 히트 패킷 화면 숫자가 다름 — 표시 스케일 분기
+ETC_20261102_084631	(dev) lua AddHP(negative)/SetHP(decrease) deducted SDR boss HP outside DoDamage - Skipped SDR, cap, lock floor, shield, and meter. Check lua[file:line]	(dev) lua AddHP(음수)/SetHP(감소) 가 SDR 보스 HP 를 DoDamage 밖에서 깎음 - SDR·캡·잠금 바닥·실드·미터를 건너뜀. lua[파일:줄] 확인
+ETC_20261102_084632	(dev) Hit with cap carryover overwritten by script/handler and unusable at SDR point - Use ScaleSkillResultCapCarry for proportional overwrite, TakeSkillResultShareDamage for redistribution	(dev) 캡 이월이 세팅된 타격을 스크립트·핸들러가 다시 써서 SDR 지점에서 못 씀 - 비례 재기록은 ScaleSkillResultCapCarry, 재분배는 TakeSkillResultShareDamage
+ETC_20261102_084633	(dev) SDR modified via SetMonsterSpecialCalcProp during combat (HP < MHP) - Effective HP changes mid-battle	(dev) 전투 중(HP < MHP) SetMonsterSpecialCalcProp 로 SDR 이 바뀜 - 유효 체력이 도중에 바뀐다
+ETC_20261102_084634	Definitely Not Popo	포포 아니야 패키지
+ETC_20261102_084635	December DLC Package Box.	12월 DLC 패키지 상자입니다.

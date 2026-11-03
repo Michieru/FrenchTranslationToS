@@ -6220,3 +6220,10 @@ UI_20261006_006219	{#8FFFA8}Defeated{/}	{#8FFFA8}처치 완료{/}
 UI_20261015_006220	{@st42b}{#D8C7A8}Relic Effects{/}{/}	{@st42b}{#D8C7A8}유물 효과{/}{/}
 UI_20261019_006221	%s%s Current:{@st66d_y}%s{/}	%s%s 보유량:{@st66d_y}%s{/}
 UI_20261019_006222	{@st42}{#AAB1BC}{s12}Displays field loot and event rewards.	{@st42}{#AAB1BC}{s12}필드 루팅과 이벤트 필드 보상이 표시됩니다.
+UI_20261026_006223	{@st66d}{s14}Purification Orb Usage Count: %s / %s{/}	{@st66d}{s14}정화 구슬 사용 횟수: %s / %s{/}
+UI_20261026_006224	{@st66d}{s14}Chaos Orb Usage Count: %s / %s{/}	{@st66d}{s14}혼돈 구슬 사용 횟수: %s / %s{/}
+UI_20261026_006225	{@st66b}Block Character Info Inspection{/}	{@st66b}내 캐릭터 정보 조회 거부{/}
+UI_20261026_006226	When enabled, other players cannot view this character's information via Inspect or /memberinfo.{nl}Party members can still view the information. This setting is configured separately for each character.	설정하면 다른 유저가 살펴보기·/memberinfo 로 이 캐릭터의 정보를 볼 수 없습니다.{nl}같은 파티원은 볼 수 있습니다. 캐릭터마다 따로 설정합니다.
+UI_20261026_006227	{@st42}{s13}Purification Orb Usage Count: %s / %s{/}	{@st42}{s13}정화 구슬 사용 횟수: %s / %s{/}
+UI_20261026_006228	{@st42}{s13}Chaos Orb Usage Count: %s / %s{/}	{@st42}{s13}혼돈 구슬 사용 횟수: %s / %s{/}
+UI_20261102_006229	{@st42b}Basic	{@st42b}기본
