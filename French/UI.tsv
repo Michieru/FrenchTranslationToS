@@ -6227,3 +6227,27 @@ UI_20261026_006226	Une fois activé, les autres joueurs ne peuvent pas consulter
 UI_20261026_006227	{@st42}{s13}Nombre d'utilisations d'Orbe de Purification : %s / %s{/}	{@st42}{s13}정화 구슬 사용 횟수: %s / %s{/}
 UI_20261026_006228	{@st42}{s13}Nombre d'utilisations d'Orbe de Chaos : %s / %s{/}	{@st42}{s13}혼돈 구슬 사용 횟수: %s / %s{/}
 UI_20261102_006229	{@st42b}Base	{@st42b}기본
+UI_20261106_006230	Clic droit ou glisser vers l'inventaire : retirer l'objet{nl}Glisser vers un autre emplacement : déplacer (échange si{nl}un objet s'y trouve)	우클릭 또는 인벤토리로 끌기: 아이템 꺼내기{nl}끌어서 다른 칸에 놓기: 칸 옮기기 (아이템이 있으면 서로 바꿈)
+UI_20261106_006231	{@st43}Créer un Objet{/}	{@st43}아이템 생성{/}
+UI_20261106_006232	{@st43}Triche : Créer un Objet{/}	{@st43}치트 : 아이템 생성{/}
+UI_20261106_006233	{@st66b}{s16}Créer un objet	{@st66b}{s16}아이템 만들기
+UI_20261106_006234	Créer un objet	아이템 만들기
+UI_20261106_006235	Tout améliorer	ALL 강화
+UI_20261106_006236	Niveau d'objet min.	최소 아이템 레벨
+UI_20261106_006237	{@st66b}{s16}Créer et améliorer une gemme	{@st66b}{s16}잼 생성 및 강화
+UI_20261106_006238	Ajuster la valeur d'Ichor	아이커 수치 조정
+UI_20261106_006239	{@st42}Créer	{@st42}생 성
+UI_20261113_006240	{@st66b}Afficher la fenêtre des debuffs de Raid{/}	{@st66b}레이드 디버프 창 보기{/}
+UI_20261113_006241	Désactivé, les buffs et debuffs de Raid ne sont pas affichés à part dans la fenêtre au centre de l'écran.{nl}Ils restent visibles dans la liste des buffs en haut à gauche. Réglage propre à chaque personnage.	끄면 레이드 버프·디버프를 화면 가운데 창에 따로 띄우지 않습니다.{nl}왼쪽 위 버프 목록에는 그대로 보입니다. 캐릭터마다 따로 설정합니다.
+UI_20261116_006242	{@st66b}Afficher la fenêtre des buffs·debuffs de Raid{/}	{@st66b}레이드 버프·디버프 창 보기{/}
+UI_20261119_006243	{@st66b}Ignorer les effets tardifs en cas de latence{/}	{@st66b}밀릴 때 늦은 효과 생략{/}
+UI_20261119_006244	Quand la connexion ralentit, ignore certaines animations d'effets déjà arrivées en retard pour réduire les saccades.{nl}Réglage propre à chaque personnage.	통신이 밀릴 때 이미 늦게 도착한 일부 효과 연출을 건너뛰어 끊김을 줄입니다.{nl}캐릭터마다 따로 설정합니다.
+UI_20261119_006245	{@st66b}Distance de début d'atténuation des particules (%s){/}	{@st66b}파티클 감쇄 시작 거리(%s){/}
+UI_20261119_006246	{@st59}Jusqu'à cette distance du point de référence (caméra ou mon personnage), les particules ne sont pas réduites{/}	{@st59}기준점(카메라 또는 내 캐릭터)에서 이 거리까지는 파티클을 줄이지 않습니다{/}
+UI_20261119_006247	{@st66b}Distance de fin d'atténuation des particules (%s){/}	{@st66b}파티클 감쇄 끝 거리(%s){/}
+UI_20261119_006248	{@st59}Au-delà de cette distance, les particules ne sont générées qu'au ratio minimal ci-dessous{/}	{@st59}이 거리부터는 아래의 최소 비율만큼만 파티클을 생성합니다{/}
+UI_20261119_006249	{@st66b}Ratio min. de particules lointaines (%s){/}	{@st66b}원거리 파티클 최소 비율(%s){/}
+UI_20261119_006250	{@st59}À 100, aucune atténuation. Plus la valeur est basse, plus les particules des effets lointains se raréfient et plus les performances s'améliorent{/}	{@st59}100이면 감쇄를 하지 않습니다. 낮출수록 먼 이펙트의 입자가 성겨지고 성능이 좋아집니다{/}
+UI_20261119_006251	{@st66b}Atténuation des particules basée sur mon personnage (par défaut : caméra){/}	{@st66b}파티클 감쇄 기준을 내 캐릭터로 (기본: 카메라){/}
+UI_20261130_006252	{@st68b}{s20}Appliquer (%s){/}	{@st68b}{s20}적용(%s){/}
+UI_20261130_006253	{@st68b}{s18}Appliquer (%s){/}	{@st68b}{s18}적용(%s){/}

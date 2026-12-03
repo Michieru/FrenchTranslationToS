@@ -29273,3 +29273,38 @@ ITEM_20260930_029272	Oh! It seems you found something.{nl}For [Lv.470] Archaeolo
 ITEM_20260930_029273	Oh! It seems you found something. It will all be deleted during the September 11 maintenance.{nl}For [Lv.470] Archaeology requests only. Cannot be used in [Lv.550] Relic Exploration requests.	앗! 뭔가 발견한 것 같습니다. 9월 11일 점검 시, 일괄 삭제됩니다.{nl}[Lv.470] 고고학 의뢰 전용입니다. [Lv.550] 유물 탐사 의뢰에서는 사용할 수 없습니다.
 ITEM_20261008_029274	Found something!{nl}- Detection range +50%{nl}[Lv.470] Archaeology only. Unavailable for [Lv.550] Relic Exploration.{nl}Exchange at Airine's Relic Shop for [Lv.550] Advanced Detector.	앗! 뭔가 발견한 것 같습니다.{nl} - 탐지 범위가 50% 더 넓어집니다.{nl}[Lv.470] 고고학 의뢰 전용입니다. [Lv.550] 유물 탐사 의뢰에서는 사용할 수 없습니다.{nl}아이리네의 유물 상점에서 [Lv.550] 유물 탐사 의뢰용 [고고학] 개량형 탐지기로 교환할 수 있습니다.
 ITEM_20261008_029275	Found something!{nl}[Lv.470] Archaeology only. Unavailable for [Lv.550] Relic Exploration.{nl}Exchange at Airine's Relic Shop for [Lv.550] Basic Detector.	앗! 뭔가 발견한 것 같습니다.{nl}[Lv.470] 고고학 의뢰 전용입니다. [Lv.550] 유물 탐사 의뢰에서는 사용할 수 없습니다.{nl}아이리네의 유물 상점에서 [Lv.550] 유물 탐사 의뢰용 [고고학] 보급형 탐지기로 교환할 수 있습니다.
+ITEM_20261127_029276	Heart-Throb Wedding Veil Costume (Female)	두근두근 웨딩 면사포 코스튬 (여)
+ITEM_20261127_029277	Pit-a-pat Veil (Female)	콩닥콩닥 면사포 (여)
+ITEM_20261127_029278	King Hanbok Costume  (Male)	상감 코스튬 (남)
+ITEM_20261127_029279	Striped Hanbok Costume (Female)	색동 코스튬 (여)
+ITEM_20261127_029280	Pink TOS Ranger Costume - Transform (Male)	TOS 스쿼드 핑크 코스튬 - 폼 체인지 (남)
+ITEM_20261127_029281	Blue TOS Ranger Costume - Transform (Female)	TOS 스쿼드 블루 코스튬 - 폼 체인지 (여)
+ITEM_20261127_029282	Yellow TOS Ranger Costume - Transform (Female)	TOS 스쿼드 옐로우 코스튬 - 폼 체인지 (여)
+ITEM_20261127_029283	Green TOS Ranger Costume - Transform (Male)	TOS 스쿼드 그린 코스튬 - 폼 체인지 (남)
+ITEM_20261127_029284	Swordsman Master Costume (Male)	소드맨 마스터 코스튬(남)
+ITEM_20261127_029285	Peltasta Master Costume (Female)	펠타스타 마스터 코스튬(여)
+ITEM_20261127_029286	Orsha Soldier Costume (Male): 7 Days	오르샤 병사 코스튬(남):7일
+ITEM_20261127_029287	Orsha Soldier Costume (Female): 7 Days	오르샤 병사 코스튬(여):7일
+ITEM_20261127_029288	Uska Costume (Male)	우스카 코스튬(남)
+ITEM_20261127_029289	Wilhelmina Costume (Female)	빌헬미나 코스튬(여)
+ITEM_20261127_029290	Orsha Soldier Costume (Male): 1 Minute	오르샤 병사 코스튬(남):1분
+ITEM_20261127_029291	Orsha Soldier Costume (Female): 1 Minute	오르샤 병사 코스튬(여):1분
+ITEM_20261127_029292	Beholder Costume (Male)	주시자 코스튬(남)
+ITEM_20261127_029293	Mercenary Post Manager Costume (Female)	용병의뢰소 소장 코스튬(여)
+ITEM_20261127_029294	Jurus Costume (Male): 7 Days	유르스 코스튬(남):7일
+ITEM_20261127_029295	Grita Costume (Female): 7 Days	그리타 코스튬(여):7일
+ITEM_20261127_029296	Lord Delmore Costume (Male)	델무어 성주 코스튬(남)
+ITEM_20261127_029297	Wizard Master Costume (Female)	위저드 마스터 코스튬(여)
+ITEM_20261127_029298	Jurus Costume (Male)	유르스 코스튬(남)
+ITEM_20261127_029299	Grita Costume (Female)	그리타 코스튬(여)
+ITEM_20261127_029300	Jurus Costume (Male): 1 Minute	유르스 코스튬(남):1분
+ITEM_20261127_029301	Grita Costume (Female): 1 Minute	그리타 코스튬(여):1분
+ITEM_20261127_029302	Paladin Follower Costume (Male)	팔라딘 추종자 코스튬(남)
+ITEM_20261127_029303	Christina Costume (Female)	크리스티나 코스튬(여)
+ITEM_20261127_029304	Manager Costume (Male)	관리직원 코스튬(남)
+ITEM_20261127_029305	Storage Keeper Costume (Female)	창고지기 코스튬(여)
+ITEM_20261127_029306	Paladin Master Costume (Male)	팔라딘 마스터 코스튬(남)
+ITEM_20261127_029307	Wings of Vaivora Costume (Female)	바이보라의 날개 교단 코스튬(여)
+ITEM_20261127_029308	Item Merchant Alf Costume (Male)	잡화상인 알프 코스튬(남)
+ITEM_20261127_029309	Equipment Merchant Jura Costume (Female)	장비상인 율라 코스튬(여)
+ITEM_20261127_029310	Manly Man Beard (Male)	여름의 남자 수염 (남)

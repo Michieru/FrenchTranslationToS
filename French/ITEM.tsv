@@ -29273,3 +29273,38 @@ ITEM_20260930_029272	Oh ! On dirait que vous avez trouvé quelque chose.{nl}Rés
 ITEM_20260930_029273	Oh ! On dirait que vous avez trouvé quelque chose. Tout sera supprimé en une fois lors de la maintenance du 11 septembre.{nl}Réservé aux requêtes d'archéologie [Niv.470]. Ne peut pas être utilisé dans les requêtes d'Exploration de Reliques [Niv.550].	앗! 뭔가 발견한 것 같습니다. 9월 11일 점검 시, 일괄 삭제됩니다.{nl}[Lv.470] 고고학 의뢰 전용입니다. [Lv.550] 유물 탐사 의뢰에서는 사용할 수 없습니다.
 ITEM_20261008_029274	Ah ! On dirait que vous avez trouvé quelque chose !{nl}- Portée de détection +50 %{nl}Réservé à l'[Niv.470] Archéologie. Inutilisable pour l'exploration de reliques [Niv.550].{nl}À échanger à la Boutique de Reliques d'Airine contre un Détecteur Avancé [Niv.550].	앗! 뭔가 발견한 것 같습니다.{nl} - 탐지 범위가 50% 더 넓어집니다.{nl}[Lv.470] 고고학 의뢰 전용입니다. [Lv.550] 유물 탐사 의뢰에서는 사용할 수 없습니다.{nl}아이리네의 유물 상점에서 [Lv.550] 유물 탐사 의뢰용 [고고학] 개량형 탐지기로 교환할 수 있습니다.
 ITEM_20261008_029275	Ah ! On dirait que vous avez trouvé quelque chose !{nl}Réservé à l'[Niv.470] Archéologie. Inutilisable pour l'exploration de reliques [Niv.550].{nl}À échanger à la Boutique de Reliques d'Airine contre un Détecteur de Base [Niv.550].	앗! 뭔가 발견한 것 같습니다.{nl}[Lv.470] 고고학 의뢰 전용입니다. [Lv.550] 유물 탐사 의뢰에서는 사용할 수 없습니다.{nl}아이리네의 유물 상점에서 [Lv.550] 유물 탐사 의뢰용 [고고학] 보급형 탐지기로 교환할 수 있습니다.
+ITEM_20261127_029276	Costume Voile de Mariage Palpitant (Femme)	두근두근 웨딩 면사포 코스튬 (여)
+ITEM_20261127_029277	Voile Palpitant (Femme)	콩닥콩닥 면사포 (여)
+ITEM_20261127_029278	Costume Hanbok Royal (Homme)	상감 코스튬 (남)
+ITEM_20261127_029279	Costume Hanbok Rayé (Femme)	색동 코스튬 (여)
+ITEM_20261127_029280	Costume TOS Rôdeur Rose - Transformation (Homme)	TOS 스쿼드 핑크 코스튬 - 폼 체인지 (남)
+ITEM_20261127_029281	Costume TOS Rôdeur Bleu - Transformation (Femme)	TOS 스쿼드 블루 코스튬 - 폼 체인지 (여)
+ITEM_20261127_029282	Costume TOS Rôdeur Jaune - Transformation (Femme)	TOS 스쿼드 옐로우 코스튬 - 폼 체인지 (여)
+ITEM_20261127_029283	Costume TOS Rôdeur Vert - Transformation (Homme)	TOS 스쿼드 그린 코스튬 - 폼 체인지 (남)
+ITEM_20261127_029284	Costume de Maître Épéiste (Homme)	소드맨 마스터 코스튬(남)
+ITEM_20261127_029285	Costume de Maître Peltaste (Femme)	펠타스타 마스터 코스튬(여)
+ITEM_20261127_029286	Costume de Soldat d'Orsha (Homme) : 7 jours	오르샤 병사 코스튬(남):7일
+ITEM_20261127_029287	Costume de Soldat d'Orsha (Femme) : 7 jours	오르샤 병사 코스튬(여):7일
+ITEM_20261127_029288	Costume d'Uska (Homme)	우스카 코스튬(남)
+ITEM_20261127_029289	Costume de Wilhelmina (Femme)	빌헬미나 코스튬(여)
+ITEM_20261127_029290	Costume de Soldat d'Orsha (Homme) : 1 minute	오르샤 병사 코스튬(남):1분
+ITEM_20261127_029291	Costume de Soldat d'Orsha (Femme) : 1 minute	오르샤 병사 코스튬(여):1분
+ITEM_20261127_029292	Costume de Beholder (Homme)	주시자 코스튬(남)
+ITEM_20261127_029293	Costume de Directeur du Bureau des Mercenaires (Femme)	용병의뢰소 소장 코스튬(여)
+ITEM_20261127_029294	Costume de Jurus (Homme) : 7 jours	유르스 코스튬(남):7일
+ITEM_20261127_029295	Costume de Grita (Femme) : 7 jours	그리타 코스튬(여):7일
+ITEM_20261127_029296	Costume du Seigneur Delmore (Homme)	델무어 성주 코스튬(남)
+ITEM_20261127_029297	Costume de Maître Mage (Femme)	위저드 마스터 코스튬(여)
+ITEM_20261127_029298	Costume de Jurus (Homme)	유르스 코스튬(남)
+ITEM_20261127_029299	Costume de Grita (Femme)	그리타 코스튬(여)
+ITEM_20261127_029300	Costume de Jurus (Homme) : 1 minute	유르스 코스튬(남):1분
+ITEM_20261127_029301	Costume de Grita (Femme) : 1 minute	그리타 코스튬(여):1분
+ITEM_20261127_029302	Costume d'Adepte Paladin (Homme)	팔라딘 추종자 코스튬(남)
+ITEM_20261127_029303	Costume de Christina (Femme)	크리스티나 코스튬(여)
+ITEM_20261127_029304	Costume d'Employé Administratif (Homme)	관리직원 코스튬(남)
+ITEM_20261127_029305	Costume de Gardien de l'Entrepôt (Femme)	창고지기 코스튬(여)
+ITEM_20261127_029306	Costume de Maître Paladin (Homme)	팔라딘 마스터 코스튬(남)
+ITEM_20261127_029307	Costume de l'Ordre des Ailes de Vaivora (Femme)	바이보라의 날개 교단 코스튬(여)
+ITEM_20261127_029308	Costume d'Alf, Marchand d'Objets (Homme)	잡화상인 알프 코스튬(남)
+ITEM_20261127_029309	Costume de Jura, Marchande d'Équipement (Femme)	장비상인 율라 코스튬(여)
+ITEM_20261127_029310	Barbe de l'Homme d'Été (Homme)	여름의 남자 수염 (남)
