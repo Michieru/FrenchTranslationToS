@@ -6345,7 +6345,7 @@ SKILL_20160323_006344	Vitesse de déplacement et attaque{nl}physique/magique aug
 SKILL_20160323_006345	Amplification Magique	마력증폭				
 SKILL_20160323_006346	Magie amplifiée après une attaque critique.	치명타와 공명하여 마력이 증폭된 상태입니다.				
 SKILL_20160323_006347	Défense réduite.	방어력이 감소된 상태입니다.				
-SKILL_20160323_006348	Niveau d'Équipe	팀 레벨				
+SKILL_20160323_006348	Niv. d'Équipe	팀 레벨				
 SKILL_20160323_006349	 - Permet d'apprendre jusqu'à 2 attributs{nl}simultanément{nl} - Commission du marché réduite (30 % {img white_right_arrow 16 16}{nl}10 %){nl} - Permet de mettre jusqu'à 5 objets en vente{nl}sur le marché{nl} - +3 de vitesse de déplacement du{nl}personnage{nl} - Nombre maximal de buffs augmenté{nl} - Permet d'utiliser les gestes Premium{nl}	 - 특성 스킬 2개 동시 수련 가능{nl} - 마켓 판매 수수료율 감소(30%{img white_right_arrow 16 16}10%){nl} - 마켓 판매 등록 아이템 개수 5개{nl} - 캐릭터 이동속도 +3{nl} - 최대 버프 적용 개수 증가{nl} - 프리미엄 제스쳐 사용 가능{nl}	SKILL_20160317_006340	- Possibilité d'apprendre jusqu'à 2 attributs{nl}simultanément{nl} - Frais de commission du Marché réduits{nl}(30 % {img white_right_arrow 16 16} 10 %){nl} - Possibilité de mettre en vente jusqu'à 5{nl}objets sur le Marché{nl} - +3 de vitesse de déplacement du{nl}personnage{nl} - Échange possible jusqu'à 30 fois seulement{nl}	- 특성 스킬 2개 동시 수련 가능{nl} - 마켓 판매 수수료율 감소(30%{img white_right_arrow 16 16}10%){nl} - 마켓 판매 등록 아이템 개수 5개{nl} - 캐릭터 이동속도 +3{nl} - 개인 거래 횟수 30회{nl} - 미션,던전 2회 추가입장	
 SKILL_20160323_006350	Augmente la chance critique de [Double{nl}taillade] de 7 % par niveau d'attribut.	스킬 [더블슬래쉬]의 치명타 확률이 특성 레벨당 7% 증가합니다.	SKILL_20150714_004290	Augmente la chance critique de [Double{nl}taillade] de 5 % par niveau d'attribut.	스킬 [더블슬래쉬]의 치명타 확률이 특성 레벨당 5% 증가합니다.	
 SKILL_20160323_006351	Augmente la chance critique de [Moulinet]{nl}de 12 % par niveau d'attribut.	스킬 [뮬리넷]의 치명타 확률이 특성 레벨당 12% 증가합니다.	SKILL_20150714_004320	Augmente la chance critique de [Moulinet]{nl}de 10 % par niveau d'attribut.	스킬 [뮬리넷]의 치명타 확률이 특성 레벨당 10% 증가합니다.	
@@ -16206,7 +16206,7 @@ SKILL_20191024_016205	Gregorate : Alerte	그레고레이트 : 경계
 SKILL_20191024_016206	Augmente les dégâts des attaques de{nl}propriété Sacré	신성 속성 공격에 받는 피해 증가				
 SKILL_20191024_016207	Aqua Benedicta : Coups supplémentaires 	아쿠아 베네딕타 : 추가타 				
 SKILL_20191024_016208	Buff caché qui active le Skill Katadikazo	카타디카조에 스킬능력을 발동시키기 위한 눈에 안보이는 버프 입니다.				
-SKILL_20191024_016209	Marque	각인				
+SKILL_20191024_016209	Graver	각인				
 SKILL_20191024_016210	Effet du compagnon multiplié par 2	컴패니언의 효과가 2배로 적용				
 SKILL_20191024_016211	Chasseur de Primes	현상금 사냥				
 SKILL_20191024_016212	Dégâts augmentés contre les monstres boss	보스 몬스터 공격시 대미지 증가				
@@ -26642,3 +26642,13 @@ SKILL_20261030_026641	[Rafale d'Estocs : Amélioration] Attribut Niv.{nl}65	[스
 SKILL_20261030_026642	[Barrage de Couteaux : Amélioration]{nl}Attribut Niv. 65	[나이프 배라지: 강화] 특성 65 레벨 달성
 SKILL_20261030_026643	[Lacrima : Amélioration] Attribut Niv. 65	[라크리마: 강화] 특성 65 레벨 달성
 SKILL_20261030_026644	[Vendetta : Amélioration] Attribut Niv. 65	[벤데타: 강화] 특성 65 레벨 달성
+SKILL_20261106_026645	Fait détoner une grenade lacrymogène à{nl}l'emplacement de la cible, créant une zone{nl}de Lacrymogène. Les ennemis dans la zone{nl}subissent continuellement des dégâts et sont{nl}affligés des affaiblissements [Aveuglement]{nl}et [Silence], voient leur Esquive réduite et{nl}subissent davantage de Dégâts Critiques de{nl}vos Skills de Picaro. Obtient [Picaresque] à{nl}l'utilisation du Skill.	대상의 위치에 최루탄을 터뜨려 최루 지대를 만듭니다. 지대 안의 적은 지속적으로 피해를 입고 [암흑] · [침묵] 디버프에 걸리며, 회피가 감소하고 자신의 피카로 스킬에 받는 치명타 대미지가 증가합니다. 스킬 사용 시 [피카레스크]를 획득합니다.
+SKILL_20261106_026646	Facteur de Skill : #{SkillFactor}#% x 10{nl}[Lacrima] Esquive de la cible -20 %, Dégâts{nl}Critiques subis de vos Skills de Picaro +20 %{nl}Dure tant que la cible reste dans la zone{nl}d'[Aveuglement] · [Silence]{nl}Durée : 5 secondes{nl}Cibles : #{CaptionRatio}#	스킬 계수 #{SkillFactor}#% x 10회{nl}[라크리마] 대상의 회피 20% 감소, 자신의 피카로 스킬에 받는 치명타 대미지 20% 증가{nl}[암흑] · [침묵] 지대 안에 있는 동안 지속{nl}지속시간 5초{nl}대상 수 #{CaptionRatio}#
+SKILL_20261106_026647	Utilisable lorsque [Picaresque] est au{nl}maximum de cumuls. Déchaîne une série{nl}d'attaques à la dague sur les ennemis devant{nl}vous. [Picaresque] est retiré après utilisation.	[피카레스크]가 최대 중첩일 때 사용할 수 있으며, 전방의 적에게 단검 공격을 연속으로 퍼붓습니다. 사용 후 [피카레스크]가 해제됩니다.
+SKILL_20261106_026648	Boost de Pièces de la Ligue de Combat{nl}d'Équipe	팀 배틀 리그 코인 부스트
+SKILL_20261106_026649	Obtenez 2x plus de Pièces de la Ligue de{nl}Combat d'Équipe pendant une durée{nl}limitée.	팀 배틀 리그 코인을 일정 시간동안 2배로 얻습니다.
+SKILL_20261204_026650	Popolion Casse-Noisette	호두까기 포포리온
+SKILL_20261204_026651	- ATQ Physique/Magique{img green_up_arrow 16 16}710{nl}- Esquive{img green_up_arrow 16 16}710{nl}- Blocage{img green_up_arrow 16 16}710	- 물리/마법 공격력 {img green_up_arrow 16 16}710{nl}- 회피 {img green_up_arrow 16 16}710{nl}- 블록 {img green_up_arrow 16 16}710
+SKILL_20261211_026652	[Événement] Prière de la Déesse	[이벤트] 여신의 기도
+SKILL_20261211_026653	[Événement] Célébration du 11e Anniversaire	[이벤트] 11주년 축하
+SKILL_20261211_026654	Ceci est un buff de Célébration du 11e{nl}Anniversaire.{nl}Dégâts finaux +5 %{nl}PV Max. +50,000{nl}Vitesse de Déplacement +5{nl}XP +500 %{nl}※ Non appliqué dans les zones PVP (Ligue de{nl}Combat d'Équipe, Guerre de Territoire, etc.).	11주년 축하 버프입니다.{nl}최종 대미지 +5%{nl}최대 HP +50,000{nl}이동 속도 +5{nl}경험치 +500%{nl}※PVP 지역에서는 적용되지 않습니다.(팀 배틀 리그, 콜로니전 등)

@@ -29308,3 +29308,41 @@ ITEM_20261127_029307	Costume de l'Ordre des Ailes de Vaivora (Femme)	바이보�
 ITEM_20261127_029308	Costume d'Alf, Marchand d'Objets (Homme)	잡화상인 알프 코스튬(남)
 ITEM_20261127_029309	Costume de Jura, Marchande d'Équipement (Femme)	장비상인 율라 코스튬(여)
 ITEM_20261127_029310	Barbe de l'Homme d'Été (Homme)	여름의 남자 수염 (남)
+ITEM_20261204_029311	Bulle de Dialogue Popo Pixel	픽셀 포포 말풍선
+ITEM_20261204_029312	Vous pouvez enregistrer l'apparence de Bulle de Dialogue Popo Pixel.{nl}Clic droit pour utiliser.	픽셀 포포 말풍선 스킨을 등록할 수 있습니다.{nl}마우스 오른쪽 클릭으로 사용합니다.
+ITEM_20261204_029313	Apparence de Dégâts - Feu	대미지 스킨 - 불
+ITEM_20261204_029314	Apparence de Dégâts - Jade	대미지 스킨 - 비취
+ITEM_20261204_029315	Apparence de Dégâts - Steampunk	대미지 스킨 - 스팀펑크
+ITEM_20261204_029316	Apparence de Dégâts - Sacré	대미지 스킨 - 신성
+ITEM_20261204_029317	Apparence de Dégâts - Glace	대미지 스킨 - 얼음
+ITEM_20261204_029318	Apparence de Dégâts - Licorne	대미지 스킨 - 유니콘
+ITEM_20261204_029319	Apparence de Dégâts - Œillet	대미지 스킨 - 카네이션
+ITEM_20261204_029320	Apparence de Dégâts - Noble	대미지 스킨 - 노블
+ITEM_20261204_029321	Apparence de Dégâts - Popo Pixel	대미지 스킨 - 픽셀 포포
+ITEM_20261211_029322	Brassard du 11e Anniversaire	TOS 11주년 암밴드
+ITEM_20261211_029323	Ce brassard a été créé pour célébrer le 11e anniversaire du tout premier lancement de Tree of Savior.	트리 오브 세이비어 11주년을 기념하여 제작된 암밴드입니다.
+ITEM_20261211_029324	Geste : Prière de la Déesse	제스처 : 여신의 기도
+ITEM_20261211_029325	Clic droit pour utiliser et enregistrer un geste.	마우스 우클릭으로 사용 가능하며, 사용 시 제스처를 등록할 수 있습니다.
+ITEM_20261215_029326	[Test] Spray Popori (Bleu)	[테스트] 포포리 스프레이 (블루)
+ITEM_20261215_029327	Équipez-le en équipement secondaire, puis maintenez C pour peindre dans la direction que vous regardez.{nl}La peinture s'estompe après un instant et disparaît lorsque vous changez de carte.	보조장비에 장착한 뒤 C키를 누르는 동안 바라보는 방향으로 페인트를 분사합니다.{nl}묻은 페인트는 잠시 후 사라지며, 맵 이동 시 제거됩니다.
+ITEM_20261215_029328	[Test] Spray Popori (Vert)	[테스트] 포포리 스프레이 (그린)
+ITEM_20261215_029329	[Test] Spray Popori (Rouge)	[테스트] 포포리 스프레이 (레드)
+ITEM_20261215_029330	[Effet d'équipement de pot à poison] Active un Skill de Reaverpede en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 리버피드의 스킬 발동
+ITEM_20261215_029331	[Effet d'équipement de pot à poison] Active un Skill de Manticen en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 맨티켄의 스킬 발동
+ITEM_20261215_029332	[Effet d'équipement de pot à poison] Active un Skill de Merge en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 머지의 스킬 발동
+ITEM_20261215_029333	[Effet d'équipement de pot à poison] Active un Skill de Mothstem en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 모스템의 스킬 발동
+ITEM_20261215_029334	[Effet d'équipement de pot à poison] Active un Skill de Biteregina en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 비테레지나의 스킬 발동
+ITEM_20261215_029335	[Effet d'équipement de pot à poison] Active un Skill de Chafer en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 체이퍼의 스킬 발동
+ITEM_20261215_029336	[Effet d'équipement de pot à poison] Active un Skill de Carapace en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 캐러페이스의 스킬 발동
+ITEM_20261215_029337	[Effet d'équipement de pot à poison] Active un Skill de Kirmeleech en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 키르멜리치의 스킬 발동
+ITEM_20261215_029338	[Effet d'équipement de pot à poison] Active un Skill de Honeypin en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 허니핀의 스킬 발동
+ITEM_20261215_029339	[Effet d'équipement de pot à poison] Active un Skill de Neop en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 네옵의 스킬 발동
+ITEM_20261215_029340	[Effet d'équipement de pot à poison] Active un Skill de Basilic en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 바실리스크의 스킬 발동
+ITEM_20261215_029341	[Effet d'équipement de pot à poison] Active un Skill de Plokste en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 플록스케의 스킬 발동
+ITEM_20261215_029342	[Effet d'équipement de pot à poison] Active un Skill de Velnewt en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 벨뉴트의 스킬 발동
+ITEM_20261215_029343	[Effet d'équipement de pot à poison] Active un Skill de Velpede en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 벨피드의 스킬 발동
+ITEM_20261215_029344	[Effet d'équipement de pot à poison] Active un Skill de Canceril en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 캔서릴의 스킬 발동
+ITEM_20261215_029345	[Effet d'équipement de pot à poison] Active un Skill de Moringponia en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 모링포니아의 스킬 발동
+ITEM_20261215_029346	[Effet d'équipement de pot à poison] Active un Skill de Tantalizer en utilisant Pot de poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 탄타이저의 스킬 발동
+ITEM_20261215_029347	[Effet d'Équipement du Pot de Poison] Active un Skill d'Upinis lors de l'utilisation du Pot de Poison	[포이즌 팟 장착 효과] 독 항아리 사용 시 몬스터 우피니스의 스킬 발동
+ITEM_20261216_029348	- Utilisation{nl}Utilisez une pièce depuis l'Inventaire ou l'Emplacement Rapide, puis appuyez sur Attaque de Base pour la lancer.{nl}Pendant le Festival des Jeux d'Hiver, vous pouvez aussi lancer en maintenant puis en relâchant la touche d'utilisation d'objet de quête, la touche d'Attaque de Base ou la pièce sur l'écran de Tuho.{nl}Plus la jauge est remplie, plus la pièce vole loin.{nl}Lorsqu'une pièce tombe dans le pot de Tuho, vous gagnez des points selon la précision et la distance de lancer.{nl}Lors d'un changement de zone, le score de Tuho en cours et	- 사용법{nl}인벤토리나 퀵슬롯에서 동전을 사용하고 기본 공격을 누르면 동전을 던집니다.{nl}겨울 놀이 축제에서는 퀘스트 아이템 사용 키, 기본 공격 키 또는 투호 화면의 동전을 길게 눌렀다가 떼어도 던질 수 있습니다.{nl}게이지를 많이 채울수록 멀리 날아갑니다.{nl}투호 안에 동전이 들어가면 정확도와 던진 거리에 따라 점수를 획득합니다.{nl}존 이동 시 진행 중이던 투호 점수와

@@ -16206,7 +16206,7 @@ SKILL_20191024_016205	Gregorate: Alert	그레고레이트 : 경계
 SKILL_20191024_016206	Increases damage from Holy property attacsk	신성 속성 공격에 받는 피해 증가				
 SKILL_20191024_016207	Aqua Benedicta: Additional Hits 	아쿠아 베네딕타 : 추가타 				
 SKILL_20191024_016208	Hidden buff that activates the skill Katadikazo	카타디카조에 스킬능력을 발동시키기 위한 눈에 안보이는 버프 입니다.				
-SKILL_20191024_016209	Mark	각인				
+SKILL_20191024_016209	Engrave	각인				
 SKILL_20191024_016210	Companion effect increased by 2x	컴패니언의 효과가 2배로 적용				
 SKILL_20191024_016211	Bounty Hunter	현상금 사냥				
 SKILL_20191024_016212	Increased damage against Boss monsters	보스 몬스터 공격시 대미지 증가				
@@ -26642,3 +26642,13 @@ SKILL_20261030_026641	[Stab Flurry: Enhance] Attribute Lv. 65	[스탭 플러리:
 SKILL_20261030_026642	[Knife Barrage: Enhance] Attribute Lv. 65	[나이프 배라지: 강화] 특성 65 레벨 달성
 SKILL_20261030_026643	[Lacrima: Enhance] Attribute Lv. 65	[라크리마: 강화] 특성 65 레벨 달성
 SKILL_20261030_026644	[Vendetta: Enhance] Attribute Lv. 65	[벤데타: 강화] 특성 65 레벨 달성
+SKILL_20261106_026645	Detonates a tear gas grenade at the target's location, creating a Lachrymator zone. Enemies in the zone continuously take damage and are afflicted with the [Blind] and [Silent] debuffs, have their Evasion reduced, and take increased Critical Damage from your Picaro skills. Gain [Picaresque] when using the skill.	대상의 위치에 최루탄을 터뜨려 최루 지대를 만듭니다. 지대 안의 적은 지속적으로 피해를 입고 [암흑] · [침묵] 디버프에 걸리며, 회피가 감소하고 자신의 피카로 스킬에 받는 치명타 대미지가 증가합니다. 스킬 사용 시 [피카레스크]를 획득합니다.
+SKILL_20261106_026646	Skill Factor: #{SkillFactor}#% x 10{nl}[Lacrima] Target's Evasion -20%, Critical Damage taken from your Picaro skills +20%{nl}Lasts while in the [Blind] · [Silent] zone{nl}Duration: 5 sec{nl}Targets: #{CaptionRatio}#	스킬 계수 #{SkillFactor}#% x 10회{nl}[라크리마] 대상의 회피 20% 감소, 자신의 피카로 스킬에 받는 치명타 대미지 20% 증가{nl}[암흑] · [침묵] 지대 안에 있는 동안 지속{nl}지속시간 5초{nl}대상 수 #{CaptionRatio}#
+SKILL_20261106_026647	Can be used when [Picaresque] is at max stacks. Unleashes a series of dagger attacks on enemies in front. [Picaresque] is removed after use.	[피카레스크]가 최대 중첩일 때 사용할 수 있으며, 전방의 적에게 단검 공격을 연속으로 퍼붓습니다. 사용 후 [피카레스크]가 해제됩니다.
+SKILL_20261106_026648	Team Battle League Coin Boost	팀 배틀 리그 코인 부스트
+SKILL_20261106_026649	Gain 2x Team Battle League Coins for a set time.	팀 배틀 리그 코인을 일정 시간동안 2배로 얻습니다.
+SKILL_20261204_026650	Nutcracker Popolion	호두까기 포포리온
+SKILL_20261204_026651	- Physical/Magic ATK{img green_up_arrow 16 16}710{nl}- Evasion{img green_up_arrow 16 16}710{nl}- Block{img green_up_arrow 16 16}710	- 물리/마법 공격력 {img green_up_arrow 16 16}710{nl}- 회피 {img green_up_arrow 16 16}710{nl}- 블록 {img green_up_arrow 16 16}710
+SKILL_20261211_026652	[Event] Goddess' Prayer	[이벤트] 여신의 기도
+SKILL_20261211_026653	[Event] 11th Anniversary Celebration	[이벤트] 11주년 축하
+SKILL_20261211_026654	This is an 11th Anniversary Celebration buff.{nl}Final DMG +5%{nl}Max HP +50,000{nl}Movement Speed +5{nl}EXP +500%{nl}※ Not applied in PVP areas (Team Battle League, Territory War, etc.).	11주년 축하 버프입니다.{nl}최종 대미지 +5%{nl}최대 HP +50,000{nl}이동 속도 +5{nl}경험치 +500%{nl}※PVP 지역에서는 적용되지 않습니다.(팀 배틀 리그, 콜로니전 등)
